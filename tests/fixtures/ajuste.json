@@ -1,0 +1,51 @@
+{
+  "panel": "P02",
+  "track": "Yuan.face",
+  "status": "needs_art",
+  "scope": "single_occurrence",
+  "base": "P01.approved",
+  "preserve": [
+    "franja",
+    "luz",
+    "contorno do rosto",
+    "ângulo",
+    "nariz"
+  ],
+  "changes": [
+    {
+      "id": "E01",
+      "region": "olhos",
+      "instruction": "Baixar o olhar para a direita da tela",
+      "refs": [
+        "olhar",
+        "olhos"
+      ],
+      "mask": null
+    },
+    {
+      "id": "E02",
+      "after": "E01.approved",
+      "region": "queixo",
+      "instruction": "Mostrar tensão contida na mandíbula",
+      "refs": [
+        "queixo"
+      ],
+      "mask": null,
+      "study_refs": [
+        "C04"
+      ],
+      "preserve": [
+        "olhar já ajustado",
+        "posição da cabeça",
+        "linha da franja"
+      ]
+    }
+  ],
+  "acceptance": [
+    "pixels externos idênticos",
+    "alteração visível dentro da máscara",
+    "P01 preservado",
+    "sem emenda na borda",
+    "atuação conjunta aprovada"
+  ]
+}

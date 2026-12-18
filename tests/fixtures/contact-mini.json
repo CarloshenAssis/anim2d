@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "shot": "contact-mini",
+  "fps": [
+    24,
+    1
+  ],
+  "size": [
+    1920,
+    1080
+  ],
+  "frames": 4,
+  "assets": {
+    "bg": {
+      "path": "art/bg.png"
+    },
+    "a1": {
+      "path": "art/a1.png",
+      "anchors": {
+        "fist": [
+          200,
+          80
+        ]
+      }
+    },
+    "a2": {
+      "path": "art/a2.png",
+      "anchors": {
+        "fist": [
+          190,
+          82
+        ]
+      }
+    },
+    "b1": {
+      "path": "art/b1.png",
+      "anchors": {
+        "fist": [
+          10,
+          80
+        ]
+      }
+    },
+    "b2": {
+      "path": "art/b2.png",
+      "anchors": {
+        "fist": [
+          20,
+          82
+        ]
+      }
+    }
+  },
+  "tracks": [
+    {
+      "id": "sky",
+      "z": 0,
+      "cells": [
+        [
+          1,
+          4,
+          "bg",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "A",
+      "z": 1,
+      "cells": [
+        [
+          1,
+          2,
+          "a1",
+          760,
+          460
+        ],
+        [
+          3,
+          4,
+          "a2",
+          780,
+          458
+        ]
+      ]
+    },
+    {
+      "id": "B",
+      "z": 2,
+      "cells": [
+        [
+          1,
+          2,
+          "b1",
+          950,
+          460
+        ],
+        [
+          3,
+          4,
+          "b2",
+          950,
+          458
+        ]
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "type": "contact",
+      "range": [
+        1,
+        4
+      ],
+      "pair": [
+        "A.fist",
+        "B.fist"
+      ],
+      "tol1080": 3
+    }
+  ]
+}

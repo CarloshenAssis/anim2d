@@ -1,0 +1,317 @@
+{
+  "version": 1,
+  "status": "draft",
+  "origin": "proposed",
+  "title": "O desvio",
+  "fps": [
+    24,
+    1
+  ],
+  "size": [
+    1920,
+    1080
+  ],
+  "sequence": "Q01",
+  "scene": "C01",
+  "script_version": 1,
+  "intent": "Mostrar como Yuan desvia a força do ataque para manter a base.",
+  "beats": [
+    {
+      "id": "N1",
+      "title": "Ler o perigo",
+      "cause": "A sombra do golpe invade o quadro.",
+      "change": "Yuan percebe o ataque."
+    },
+    {
+      "id": "N2",
+      "title": "Decidir",
+      "cause": "O ataque vem na direção dele.",
+      "change": "Yuan opta pelo desvio e firma a base."
+    },
+    {
+      "id": "N3",
+      "title": "Desviar",
+      "cause": "Os punhos se tocam.",
+      "change": "Yuan guia a força num arco."
+    },
+    {
+      "id": "N4",
+      "title": "Mostrar o resultado",
+      "cause": "O giro muda a direção do ataque.",
+      "change": "B perde a base e Yuan relaxa sem desviar a atenção."
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "framing": "Detalhe",
+      "camera": "fixa",
+      "axis": "mesmo lado",
+      "entry": "Alerta",
+      "exit": "Decisão",
+      "panels": [
+        {
+          "id": "P01",
+          "beat": "N1",
+          "duration": 12,
+          "action": "Yuan observa à direita. A sombra de um braço invade o quadro e anuncia o golpe",
+          "emotion": "Alerta",
+          "sound": "Vento baixo",
+          "dialogue": null,
+          "refs": [
+            "neutro",
+            "olhos"
+          ],
+          "art": null,
+          "status": "needs_art",
+          "study_refs": [
+            "C01",
+            "C02"
+          ]
+        },
+        {
+          "id": "P02",
+          "beat": "N2",
+          "duration": 12,
+          "action": "Os olhos baixam para a trajetória. A mandíbula endurece e ele escolhe o desvio",
+          "emotion": "Decisão",
+          "sound": "Inspiração curta",
+          "dialogue": null,
+          "refs": [
+            "olhar",
+            "queixo"
+          ],
+          "art": null,
+          "status": "needs_art",
+          "study_refs": [
+            "C04",
+            "C01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "framing": "Conjunto",
+      "camera": "fixa",
+      "axis": "mesmo lado",
+      "entry": "A à esquerda, B à direita",
+      "exit": "B recua à direita. A firme",
+      "panels": [
+        {
+          "id": "P03",
+          "beat": "N2",
+          "duration": 12,
+          "action": "Yuan à esquerda, B à direita. Yuan baixa o centro de gravidade e prepara o apoio",
+          "emotion": "Prontidão",
+          "sound": "Sola no chão",
+          "dialogue": null,
+          "refs": [
+            "alerta",
+            "bota"
+          ],
+          "art": null,
+          "status": "needs_art",
+          "study_refs": [
+            "B01",
+            "B02",
+            "D01"
+          ]
+        },
+        {
+          "id": "P04",
+          "beat": "N3",
+          "duration": 4,
+          "action": "B avança da direita. Os punhos encostam no último quadro",
+          "emotion": "Esforço",
+          "sound": "Toque seco em 40",
+          "dialogue": null,
+          "refs": [
+            "punho",
+            "tres_quartos"
+          ],
+          "art": null,
+          "status": "needs_art",
+          "study_refs": [
+            "D02",
+            "D03",
+            "A05",
+            "A02"
+          ]
+        },
+        {
+          "id": "P05",
+          "beat": "N3",
+          "duration": 8,
+          "action": "Os dois giram mantendo o contato. O braço dianteiro muda e revela a curva do desvio",
+          "emotion": "Concentração",
+          "sound": "Manga corta o ar",
+          "dialogue": null,
+          "refs": [
+            "costas",
+            "punho"
+          ],
+          "art": null,
+          "status": "needs_art",
+          "study_refs": [
+            "D04",
+            "B04",
+            "A06"
+          ]
+        },
+        {
+          "id": "P06",
+          "beat": "N3",
+          "duration": 4,
+          "action": "Pausa no extremo do giro. A faixa continua e mostra a direção da força",
+          "emotion": "Tensão",
+          "sound": "Breve queda de som",
+          "dialogue": null,
+          "refs": [
+            "faixa",
+            "punho"
+          ],
+          "art": null,
+          "status": "needs_art",
+          "study_refs": [
+            "D05",
+            "A06",
+            "C02"
+          ]
+        },
+        {
+          "id": "P07",
+          "beat": "N4",
+          "duration": 20,
+          "action": "As mãos se soltam. B precisa recuperar o equilíbrio e Yuan mantém o apoio",
+          "emotion": "Controle",
+          "sound": "Passo de B",
+          "dialogue": null,
+          "refs": [
+            "perfil",
+            "bota"
+          ],
+          "art": null,
+          "status": "needs_art",
+          "study_refs": [
+            "D06",
+            "B01"
+          ]
+        }
+      ],
+      "contact_review": {
+        "actor_left": "Yuan",
+        "actor_right": "B (provisório)",
+        "local_range": [
+          16,
+          28
+        ],
+        "global_range_at_96_frames": [
+          40,
+          52
+        ],
+        "checkpoints": [
+          {
+            "at": 39,
+            "study": "D02",
+            "relation": "gap"
+          },
+          {
+            "at": 40,
+            "study": "D03",
+            "relation": "touch"
+          },
+          {
+            "at": 44,
+            "study": "D04",
+            "relation": "rotation_guide_only"
+          },
+          {
+            "at": 50,
+            "study": "D05",
+            "relation": "load"
+          },
+          {
+            "at": 53,
+            "study": "D06",
+            "relation": "separate"
+          }
+        ],
+        "anatomical_sides": "needs_pose_review",
+        "recompute_from_panel_events_on_retime": true
+      }
+    },
+    {
+      "id": "S03",
+      "framing": "Close",
+      "camera": "fixa",
+      "axis": "mesmo lado",
+      "entry": "Olhar à direita",
+      "exit": "Atenção mantida",
+      "panels": [
+        {
+          "id": "P08",
+          "beat": "N4",
+          "duration": 12,
+          "action": "O olhar de Yuan acompanha B à direita. O queixo ainda está tenso",
+          "emotion": "Vigilância",
+          "sound": "Respiração",
+          "dialogue": null,
+          "refs": [
+            "determinado",
+            "queixo"
+          ],
+          "art": null,
+          "status": "needs_art",
+          "study_refs": [
+            "C04",
+            "C06"
+          ]
+        },
+        {
+          "id": "P09",
+          "beat": "N4",
+          "duration": 12,
+          "action": "A tensão do queixo cede. O olhar continua atento",
+          "emotion": "Alívio contido",
+          "sound": "Retorno do vento",
+          "dialogue": null,
+          "refs": [
+            "neutro",
+            "olhar"
+          ],
+          "art": null,
+          "status": "needs_art",
+          "study_refs": [
+            "C06",
+            "C01"
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "contact",
+      "panel": "P04",
+      "offset": 3,
+      "end_panel": "P06",
+      "end_offset": 3
+    },
+    {
+      "id": "touch_sfx",
+      "panel": "P04",
+      "offset": 3
+    },
+    {
+      "id": "music_test",
+      "absolute": 40,
+      "sync_to": "contact",
+      "test_only": true
+    }
+  ],
+  "reference_catalogs": [
+    "referencias/indice.json",
+    "referencias/combate.json"
+  ]
+}
