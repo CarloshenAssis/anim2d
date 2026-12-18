@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-pytest.importorskip("mcp")
+pytest.importorskip("mcp.server.fastmcp", reason="requer mcp<2: pip install -e \".[mcp]\"")
 from mcp import ClientSession, StdioServerParameters
 from mcp.client.stdio import stdio_client
 
